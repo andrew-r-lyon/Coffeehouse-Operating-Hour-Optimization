@@ -23,6 +23,7 @@ The objective of this project was to transform fragmented transactional data int
 ## Skills & Tools
 
 Excel: PivotTables, Excel formulas
+
 Power BI: ETL, visualizations, dashboard development
 
 ## Results & Business Recommendations
