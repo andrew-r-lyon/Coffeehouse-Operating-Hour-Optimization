@@ -33,6 +33,7 @@ The analysis showed that, contrary to my belief, the 4-5pm hour was less profita
 <img width="481" height="300" alt="Hour Optimization Stacked Chart" src="https://github.com/user-attachments/assets/ee591df8-77f4-44b7-9cd3-9d19711d8c39" />
 
 
+
 Based on these findings, if an hour reduction was to be made, I would've suggested it be the 4-5pm hour for sure, potentially next up being the 3-4pm or the 8-9am.
 
 ## Next Steps 
@@ -44,6 +45,7 @@ Because I was the general manager, I had full operational authority to execute m
 **Across the summer months (June, July & August), the coffeehouse saw a 10% increase in revenue and a 12% decrease in wages paid compared to the same period last year.**
 
 I believe ongoing updates and similar operational analysis will aid in providing operational strategy for managerial staff within the organization regarding hours of operation. If I were to do this project again, I would:
+
 - Track higher granularity labor hour data to calculate an accurate "cost per labor hour" measure
 - Factor in holidays, promotions, or specials to analyze their impact on summer traffic
 - Use community survey and feedback data to ensure the changes reflect what the customers want from the coffeehouse
