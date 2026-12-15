@@ -4,7 +4,7 @@
 
 This project uses historical point-of-sale (POS) data to determine whether staffing and seasonal operating schedules are aligned with customer demand. Data was exported from the POS system into Excel where it was cleaned and transformed to only retain necessary columns to support analysis of customer demand per operating hour. The resulting dashboards in Power BI provided stakeholders with an objective view of seasonal traffic and sales volume to accurately determine a summer schedule for 2026.  Recommendations were made to reduce operating hours to close at 3pm instead of 5pm, which was associated with a **10% growth in revenue and 12% reduction in wages expense** compared to the same period in the previous year.
 
-<img width="481" height="300" alt="summer_financial_comparison" src="https://github.com/user-attachments/assets/db16198f-e71c-485a-a584-d1ac09d82e6e" />
+<img width="1586" height="992" alt="summer_financial_comparison" src="https://github.com/user-attachments/assets/35b78694-2b57-4d55-82b3-1dad7c756741" />
 
 
 ## Business Problem
@@ -45,7 +45,8 @@ Based on these findings, if an hour reduction was to be made, I would've suggest
 
 Because I was the general manager, I had full operational authority to execute my own recommendations and follow up for further analysis. The coffee shop changed its operating hours from 8-5pm to 8-3pm, and as I followed this project to its end, I compared sales and wages expenses year to year:
 
-<img width="481" height="300" alt="summer_financial_comparison" src="https://github.com/user-attachments/assets/1e3512b1-811b-454c-9bec-a8cda336551c" />
+<img width="1586" height="992" alt="summer_financial_comparison" src="https://github.com/user-attachments/assets/a824ab14-c50f-4d0f-97d5-6790a68ee32d" />
+
 
 **Across the summer months (June, July & August), the coffeehouse saw a 10% increase in revenue and a 12% decrease in wages paid compared to the same period last year.**
 
