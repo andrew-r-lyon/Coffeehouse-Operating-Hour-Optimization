@@ -6,6 +6,7 @@ This project uses historical point-of-sale (POS) data to determine whether staff
 
 <img width="2180" height="950" alt="summer_financial_comparison" src="https://github.com/user-attachments/assets/db16198f-e71c-485a-a584-d1ac09d82e6e" />
 
+
 ## Business Problem
 
 Last summer, my coffeehouse experienced a significant decrease in customer traffic that negatively impacted profit. This year, I needed to make sure operating hours were:
@@ -15,16 +16,19 @@ Last summer, my coffeehouse experienced a significant decrease in customer traff
   
 The objective of this project was to transform fragmented transactional data into an interactive business intelligence solution that could help me make an informed, data-driven decision about the summer hours of my coffeehouse.
 
+
 ## Methodology
 1. Imported POS exports into Excel for cleaning and transformation
 2. Created calculated columns for date dimensions to aid in sales analysis by month, day, and hour of day
 3. Imported Excel sheet to Power BI where I designed interactive visuals that created new insights
+
 
 ## Skills & Tools
 
 Excel: PivotTables, Excel formulas
 
 Power BI: ETL, visualizations, dashboard development
+
 
 ## Results & Business Recommendations
 
@@ -35,6 +39,7 @@ The analysis showed that, contrary to my belief, the 4-5pm hour was less profita
 
 
 Based on these findings, if an hour reduction was to be made, I would've suggested it be the 4-5pm hour for sure, potentially next up being the 3-4pm or the 8-9am.
+
 
 ## Next Steps 
 
@@ -49,6 +54,7 @@ I believe ongoing updates and similar operational analysis will aid in providing
 - Track higher granularity labor hour data to calculate an accurate "cost per labor hour" measure
 - Factor in holidays, promotions, or specials to analyze their impact on summer traffic
 - Use community survey and feedback data to ensure the changes reflect what the customers want from the coffeehouse
+
 
 ## Limitations
 
