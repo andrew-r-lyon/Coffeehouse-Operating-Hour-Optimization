@@ -28,7 +28,7 @@ Power BI: ETL, visualizations, dashboard development
 
 ## Results & Business Recommendations
 
-The analysis showed that, contrary to my belief, the 4-5pm hour was less profitable than the 8-9am hour on any given day (The 3-4pm hour was also comparable to the 8-9am). The count of orders during the 10-11am hour (926) was almost surpassing the count of orders from 4-5pm every day *combined* (980)
+The analysis showed that, contrary to my belief, the 4-5pm hour was less profitable than the 8-9am hour on any given day (The 3-4pm hour was also comparable to the 8-9am). The count of orders during the 10-11am hour (926) was almost surpassing the count of orders from 4-5pm every day *combined* (980).
 
 <img width="481" height="300" alt="Hour Optimization Stacked Chart" src="https://github.com/user-attachments/assets/ee591df8-77f4-44b7-9cd3-9d19711d8c39" />
 
