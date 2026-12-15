@@ -31,6 +31,7 @@ The analysis showed that, contrary to my belief, the 4-5pm hour was less profita
 
 <img width="481" height="300" alt="Hour Optimization Stacked Chart" src="https://github.com/user-attachments/assets/ee591df8-77f4-44b7-9cd3-9d19711d8c39" />
 
+
 Based on these findings, if an hour reduction was to be made, I would've suggested it be the 4-5pm hour for sure, potentially next up being the 3-4pm or the 8-9am.
 
 ## Next Steps 
